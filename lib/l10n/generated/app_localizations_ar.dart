@@ -15,7 +15,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get personalizeYourExperience => 'خصص تجربتك';
 
   @override
-  String get setupMessage => 'اختر اللغة ونمط العرض المفضلين لديك لتبدأ تجربة مريحة ومصممة خصيصًا لتناسب أسلوبك.';
+  String get setupMessage =>
+      'اختر اللغة ونمط العرض المفضلين لديك لتبدأ تجربة مريحة ومصممة خصيصًا لتناسب أسلوبك.';
 
   @override
   String get language => 'اللغة';
@@ -78,16 +79,20 @@ class AppLocalizationsAr extends AppLocalizations {
   String get passwordRequired => 'كلمة المرور مطلوبة';
 
   @override
-  String get passwordUppercase => 'يجب أن تحتوي كلمة المرور على حرف كبير واحد على الأقل';
+  String get passwordUppercase =>
+      'يجب أن تحتوي كلمة المرور على حرف كبير واحد على الأقل';
 
   @override
-  String get passwordLowercase => 'يجب أن تحتوي كلمة المرور على حرف صغير واحد على الأقل';
+  String get passwordLowercase =>
+      'يجب أن تحتوي كلمة المرور على حرف صغير واحد على الأقل';
 
   @override
-  String get passwordNumber => 'يجب أن تحتوي كلمة المرور على رقم واحد على الأقل';
+  String get passwordNumber =>
+      'يجب أن تحتوي كلمة المرور على رقم واحد على الأقل';
 
   @override
-  String get passwordSpecialChar => 'يجب أن تحتوي كلمة المرور على رمز خاص واحد على الأقل';
+  String get passwordSpecialChar =>
+      'يجب أن تحتوي كلمة المرور على رمز خاص واحد على الأقل';
 
   @override
   String get passwordLength => 'يجب أن تكون كلمة المرور أطول من 8 أحرف';

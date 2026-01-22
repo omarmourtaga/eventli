@@ -1,0 +1,31 @@
+import java.util.Properties
+import org.gradle.api.GradleException
+
+pluginManagement {
+    def flutterSdkPath = new Properties()
+    file("../local.properties").withInputStream { flutterSdkPath.load(it) }
+    def flutterSdkPathValue = flutterSdkPath.getProperty("flutter.sdk")
+
+    if (flutterSdkPathValue == null) {
+        throw new GradleException("flutter.sdk not set in local.properties")
+    }
+
+    includeBuild("$flutterSdkPathValue/packages/flutter_tools/gradle")
+
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = "evently"
+include ':app'
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}

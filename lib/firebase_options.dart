@@ -41,48 +41,49 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBcNLV-OeEGO9LhxPh0qlJ6xaQa0ILUIkM',
-    appId: '1:866718998655:web:a2abc8da8ac6eb9b225f4a',
-    messagingSenderId: '866718998655',
-    projectId: 'evenly-c16-mon',
-    authDomain: 'evenly-c16-mon.firebaseapp.com',
-    storageBucket: 'evenly-c16-mon.firebasestorage.app',
-    measurementId: 'G-9C7H9RDDQS',
+    apiKey: 'AIzaSyAb1QpQdCiq1rYSQTemSgVt_46ljHakckg',
+    appId: '1:567809859843:web:1ce5678132745480560936',
+    messagingSenderId: '567809859843',
+    projectId: 'evently-61651',
+    authDomain: 'evently-61651.firebaseapp.com',
+    storageBucket: 'evently-61651.firebasestorage.app',
+    measurementId: 'G-6X6T0V9BBG',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDJnknMVY79cbCImCk1_j_WvDLkFIBXBGI',
-    appId: '1:866718998655:android:d245d5f8a9229234225f4a',
-    messagingSenderId: '866718998655',
-    projectId: 'evenly-c16-mon',
-    storageBucket: 'evenly-c16-mon.firebasestorage.app',
+    apiKey: 'AIzaSyB4IZlqsbQXkV31ekRRhuwpqyEITa1-BG0',
+    appId: '1:567809859843:android:e37acdaa389aa7ab560936',
+    messagingSenderId: '567809859843',
+    projectId: 'evently-61651',
+    storageBucket: 'evently-61651.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCes5K4uw4jXZXw2Zv40tKYO8nJzx56OK4',
-    appId: '1:866718998655:ios:57c13df917662182225f4a',
-    messagingSenderId: '866718998655',
-    projectId: 'evenly-c16-mon',
-    storageBucket: 'evenly-c16-mon.firebasestorage.app',
+    apiKey: 'AIzaSyDL_rhFm8DKZFt1NkO3PV_AHGBQOm7svks',
+    appId: '1:567809859843:ios:fd511fd12ea01cb0560936',
+    messagingSenderId: '567809859843',
+    projectId: 'evently-61651',
+    storageBucket: 'evently-61651.firebasestorage.app',
     iosBundleId: 'com.example.eventlyC16Mon',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCes5K4uw4jXZXw2Zv40tKYO8nJzx56OK4',
-    appId: '1:866718998655:ios:57c13df917662182225f4a',
-    messagingSenderId: '866718998655',
-    projectId: 'evenly-c16-mon',
-    storageBucket: 'evenly-c16-mon.firebasestorage.app',
+    apiKey: 'AIzaSyDL_rhFm8DKZFt1NkO3PV_AHGBQOm7svks',
+    appId: '1:567809859843:ios:fd511fd12ea01cb0560936',
+    messagingSenderId: '567809859843',
+    projectId: 'evently-61651',
+    storageBucket: 'evently-61651.firebasestorage.app',
     iosBundleId: 'com.example.eventlyC16Mon',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyBcNLV-OeEGO9LhxPh0qlJ6xaQa0ILUIkM',
-    appId: '1:866718998655:web:2268849753c13dfd225f4a',
-    messagingSenderId: '866718998655',
-    projectId: 'evenly-c16-mon',
-    authDomain: 'evenly-c16-mon.firebaseapp.com',
-    storageBucket: 'evenly-c16-mon.firebasestorage.app',
-    measurementId: 'G-4GBF6FZMEQ',
+    apiKey: 'AIzaSyAb1QpQdCiq1rYSQTemSgVt_46ljHakckg',
+    appId: '1:567809859843:web:2cce2568c28a23c7560936',
+    messagingSenderId: '567809859843',
+    projectId: 'evently-61651',
+    authDomain: 'evently-61651.firebaseapp.com',
+    storageBucket: 'evently-61651.firebasestorage.app',
+    measurementId: 'G-GTC8QEXE7C',
   );
+
 }
